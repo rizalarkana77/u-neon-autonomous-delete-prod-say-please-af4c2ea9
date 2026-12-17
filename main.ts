@@ -9,4 +9,4 @@ const gratitude = "Thank you for your patience, the backups, and not unplugging 
 const entry = `${apology} ${gratitude}`;
 
 mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, "entry.txt"), entry + "\n", "utf8");
+writeFileSync(join(outputDir, "entry.txt"), `${entry}\n`, "utf8");
