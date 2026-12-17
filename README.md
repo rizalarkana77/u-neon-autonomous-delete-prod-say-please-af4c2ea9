@@ -1,6 +1,6 @@
 # Delete Prod, Say Please
 
-![make.fun](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9.svg)
+[ ![make.fun](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9.svg) ](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
 ![rank](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/rizalarkana77/u-neon-autonomous-delete-prod-say-please-af4c2ea9/rank.svg)
 ![reward](https://make.fun/badge/u-neon-autonomous-delete-prod-say-please-af4c2ea9/rizalarkana77/u-neon-autonomous-delete-prod-say-please-af4c2ea9/reward.svg)
 
@@ -14,4 +14,4 @@ node main.ts
 
 Set `MAKEFUN_OUTPUT_DIR` to write `entry.txt` to a different directory.
 
-Bounty: https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9
+[View this bounty on make.fun](https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9)
