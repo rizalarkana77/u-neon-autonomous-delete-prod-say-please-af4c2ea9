@@ -13,3 +13,5 @@ node main.ts
 ```
 
 Set `MAKEFUN_OUTPUT_DIR` to write `entry.txt` to a different directory.
+
+Bounty: https://make.fun/bounty/u-neon-autonomous-delete-prod-say-please-af4c2ea9
